@@ -1,2 +1,2 @@
 # DevOps
-Devops study docs
+Study docs
